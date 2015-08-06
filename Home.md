@@ -1,3 +1,5 @@
+# Plugin Update #
+
 With the launch of Adobe's Digital Publishing Solution (2015) we've stopped development on this plugin.
 
 For some time we've been working on a completely new plugin that's been built from the ground up. This plugin currently works for the new DPS 2015 but we're currently working on making it backwards compatible. It will eventually replace this current plugin.
